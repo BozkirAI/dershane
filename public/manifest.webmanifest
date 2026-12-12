@@ -1,0 +1,21 @@
+{
+  "name": "BozkırEdu Dershane - 9, 10 ve 11. Sınıf",
+  "short_name": "BozkırEdu",
+  "description": "Anadolu ve Fen Lisesi 9, 10 ve 11. sınıf öğrencileri için ücretsiz, açık kaynaklı ve çevrimdışı çalışan çalışma platformu.",
+  "background_color": "#f7f4ec",
+  "theme_color": "#171411",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

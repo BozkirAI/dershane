@@ -1,0 +1,194 @@
+/* ==========================================================================
+   Design System Tokens — Online Dershane
+   Editorial study-desk aesthetic:
+   - Self-hosted OFL fonts: Bricolage Grotesque + Atkinson Hyperlegible Next + JetBrains Mono
+   - Crisp radius discipline (panel 16px, card 12px, control 8px, chip 6px)
+   - Strict 4px rhythm, tabular numerals, compositor-only ease-out motion
+   ========================================================================== */
+
+:root {
+  /* Typography families — self-hosted offline variable fonts */
+  --font-display:
+    'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans:
+    'Atkinson Hyperlegible Next', system-ui, -apple-system, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif:
+    'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-mono:
+    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', monospace;
+
+  /* Type scale (rem — respects browser font size and --font-scale) */
+  --font-scale: 1;
+  --reading-scale: 1;
+  --reading-size: 1rem;
+  --reading-leading: 1.72;
+  --text-xs: 0.75rem;       /* 12px */
+  --text-sm: 0.875rem;      /* 14px */
+  --text-base: 1rem;        /* 16px */
+  --text-lg: 1.125rem;      /* 18px */
+  --text-xl: 1.375rem;      /* 22px */
+  --text-2xl: 1.75rem;      /* 28px */
+  --text-3xl: 2.375rem;     /* 38px */
+
+  /* Unitless line heights */
+  --leading-display: 1.08;
+  --leading-tight: 1.2;
+  --leading-snug: 1.38;
+  --leading-normal: 1.58;
+  --leading-relaxed: 1.72;
+
+  /* Deliberate weight discipline */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Tracking */
+  --tracking-display: -0.03em;
+  --tracking-heading: -0.02em;
+  --tracking-normal: 0;
+
+  /* Optimal reading measure */
+  --measure-prose: 70ch;
+
+  /* Spacing scale (strict 4px grid) */
+  --space-0: 0;
+  --space-1: 0.25rem;       /* 4px */
+  --space-2: 0.5rem;        /* 8px */
+  --space-3: 0.75rem;       /* 12px */
+  --space-4: 1rem;          /* 16px */
+  --space-5: 1.25rem;       /* 20px */
+  --space-6: 1.5rem;        /* 24px */
+  --space-8: 2rem;          /* 32px */
+  --space-10: 2.5rem;       /* 40px */
+  --space-12: 3rem;         /* 48px */
+  --space-16: 4rem;         /* 64px */
+
+  /* Layout geometry */
+  --page-gutter: 1rem;
+  --section-gap: 2rem;
+  --card-pad: 1.25rem;
+  --group-gap: 0.75rem;
+  --header-height: 3.75rem; /* 60px */
+  --sidebar-width: 15rem;   /* 240px expanded */
+  --sidebar-collapsed: 4.75rem; /* 76px collapsed */
+  --container-max: 73.75rem; /* 1180px — BozkırEdu editorial container */
+  --container-narrow: 55rem; /* 880px — reading studio container */
+  --container-wide: 85rem;   /* 1360px */
+
+  /* BozkırEdu crisp radius scale */
+  --radius-xs: 4px;
+  --radius-chip: 6px;
+  --radius-sm: 6px;
+  --radius-control: 8px;
+  --radius-md: 8px;
+  --radius-card: 12px;
+  --radius-lg: 12px;
+  --radius-panel: 16px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  /* Z-index layers */
+  --z-base: 0;
+  --z-sticky: 30;
+  --z-dropdown: 50;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+  --z-skip: 200;
+
+  /* Focus ring (WCAG 2.2 AA 1.4.11 & 2.4.13) */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: var(--focus-ring, var(--accent));
+
+  /* Motion — BozkırEdu crisp exponential ease-out, zero bounce */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-linear: linear;
+  --dur-instant: 90ms;
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 340ms;
+  --press-scale: 0.96;
+
+  /* Accessible touch/click hit targets */
+  --hit-min: 2.375rem;      /* 38px compact editorial desktop */
+  --hit-touch: 2.75rem;     /* 44px touch */
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --page-gutter: 1.5rem;
+    --section-gap: 2.5rem;
+    --card-pad: 1.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --page-gutter: 2rem;
+  }
+}
+
+/* Reading typography scale for study studio ([data-reading-scale="sm" | "md" | "lg"]) */
+:root[data-reading-scale='sm'],
+[data-reading-scale='sm'] {
+  --reading-scale: 0.9375;
+  --reading-size: 0.9375rem;
+  --reading-leading: 1.65;
+}
+
+:root[data-reading-scale='md'],
+[data-reading-scale='md'] {
+  --reading-scale: 1;
+  --reading-size: 1rem;
+  --reading-leading: 1.74;
+}
+
+:root[data-reading-scale='lg'],
+[data-reading-scale='lg'] {
+  --reading-scale: 1.125;
+  --reading-size: 1.125rem;
+  --reading-leading: 1.82;
+}
+
+/* Reduced motion preference (OS-level and explicit in-app [data-motion="none"]) */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 0.01ms;
+    --dur-fast: 0.01ms;
+    --dur-base: 0.01ms;
+    --dur-slow: 0.01ms;
+  }
+}
+
+:root[data-motion='none'],
+:root[data-reduced-motion='true'],
+:root[data-animations='off'] {
+  --dur-instant: 0.01ms;
+  --dur-fast: 0.01ms;
+  --dur-base: 0.01ms;
+  --dur-slow: 0.01ms;
+}
+
+:root[data-motion='none'] *,
+:root[data-motion='none'] *::before,
+:root[data-motion='none'] *::after,
+:root[data-animations='off'] *,
+:root[data-animations='off'] *::before,
+:root[data-animations='off'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Suppress color transition smearing during theme swaps */
+:root[data-theme-switching] *,
+:root[data-theme-switching] *::before,
+:root[data-theme-switching] *::after {
+  transition: none !important;
+  animation: none !important;
+}

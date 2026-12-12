@@ -1,0 +1,605 @@
+import type { SubjectCurriculum } from '../../../types/curriculum';
+
+export const grade10Cografya: SubjectCurriculum = {
+  id: 'cografya',
+  name: 'Coğrafya',
+  grade: 10,
+  curriculumVersion: 'maarif_2024',
+  track: 'ortak',
+  description:
+    '10. sınıf Türkiye Yüzyılı Maarif Modeli Coğrafya dersi; Coğrafyanın Doğası, Mekânsal Bilgi Teknolojileri, Doğal Sistemler, Beşerî Sistemler, Ekonomik Faaliyetler, Afetler ve Küresel Bağlantılar ünitelerini kapsar.',
+  units: [
+    {
+      id: 'g10-cog-u1',
+      title: 'Coğrafyanın Doğası',
+      order: 1,
+      topics: [
+        {
+          id: 'g10-cog-u1-t1',
+          unitId: 'g10-cog-u1',
+          title: 'Coğrafi Bakış, Mekân ve Dağılış İlkeleri',
+          kazanimlar: [
+            'COĞ.10.1.1: Coğrafi düşünmenin temel kavramlarını (konum, mekân, dağılış, değişim, sürdürülebilirlik) güncel olaylar üzerinden uygular.',
+          ],
+          ozet:
+            'Coğrafya doğal ve beşerî olayları dağılış, nedensellik ve karşılıklı ilgi ilkeleriyle inceler. Bir olayın nerede, neden orada ve çevresiyle nasıl etkileşimde olduğu coğrafi bakışı kurar.',
+          konuAnlatimi:
+            'Coğrafi bakış açısı herhangi bir olguyu (örneğin kuraklık, kent büyümesi veya ulaşım koridorları) yalnızca tek bir nedene bağlamadan mekânsal bağlamında ele alır. Dağılış ilkesi olayın yeryüzündeki yayılışını harita üzerinde gösterir ve coğrafyayı diğer bilimlerden ayıran ana ilkedir.\n\nNedensellik ilkesi olgunun ortaya çıkış sebeplerini, karşılıklı ilgi (bağlantı) ilkesi ise doğal çevre ile insan etkinlikleri arasındaki çift yönlü etkileşimi araştırır. Sürdürülebilirlik kavramı ise doğal kaynakların bugünün gereksinimlerini karşılarken gelecek kuşakların hakkını koruyacak biçimde planlanmasını öngörür.',
+          anahtarKavramlar: [
+            { term: 'Dağılış İlkesi', definition: 'Coğrafi olayların yatay, dikey ve zamansal yayılış alanlarını belirleme yöntemi.' },
+            { term: 'Mekânsal Etkileşim', definition: 'Farklı yerler ve doğal-beşerî unsurlar arasındaki karşılıklı akış ve bağlantı.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Türkiye de çay tarımının Doğu Karadeniz kıyılarında yoğunlaşmasını coğrafyanın üç ilkesiyle açıklayınız.',
+              cozum: 'Dağılış: Rize ve çevresinde yoğunlaşır. Nedensellik: Yıl boyu yağışlı iklim ve yıkanmış asidik toprak çay için uygundur. Karşılıklı ilgi: Çay tarımı bölgedeki yerleşim ve geçim yapısını şekillendirir.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'g10-cog-u2',
+      title: 'Mekânsal Bilgi Teknolojileri',
+      order: 2,
+      topics: [
+        {
+          id: 'g10-cog-u2-t1',
+          unitId: 'g10-cog-u2',
+          title: 'Coğrafi Bilgi Sistemleri (CBS) ve Uzaktan Algılama',
+          kazanimlar: [
+            'COĞ.10.2.1: CBS katman mantığını ve uzaktan algılama verilerinin haritalama süreçlerindeki kullanım alanlarını açıklar.',
+          ],
+          ozet:
+            'CBS, konuma dayalı verileri katmanlar halinde depolayıp analiz eden sistemdir. Uzaktan algılama ise uydu ve insansız hava araçlarıyla yeryüzüne dokunmadan veri toplar.',
+          konuAnlatimi:
+            'Coğrafi Bilgi Sistemleri (CBS), yeryüzüne ait verileri nokta (örneğin okul, istasyon), çizgi (yol, akarsu, fay hattı) ve alan/poligon (orman, ilçe sınırı, göl) biçiminde katmanlara ayırarak çakıştırır. Bu katmanların birlikte sorgulanmasıyla heyelan risk haritaları, en kısa acil durum rotaları veya güneş enerjisi santrali yer seçimi yapılabilir.\n\nUzaktan algılama, uydulardan veya hava araçlarından yansıyan elektromanyetik dalgaları algılayarak orman yangınlarını, tarımsal rekolteyi, buzulların erimesini ve kent yayılmasını anlık izlemeye olanak tanır. Küresel Konumlandırma Sistemleri (GNSS/GPS) ise saha verilerinin hassas koordinatlarını sağlar.',
+          anahtarKavramlar: [
+            { term: 'CBS (GIS)', definition: 'Mekânsal verileri toplama, katmanlı olarak saklama, sorgulama ve haritalama yazılım-donanım bütünü.' },
+            { term: 'Uzaktan Algılama', definition: 'Uydu veya hava sensörleriyle temas kurmadan yeryüzü hakkında görüntü ve veri elde etme tekniği.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Bir kentte yeni hastane yeri seçilirken CBS de hangi katmanların çakıştırılması gerekir?',
+              cozum: 'Nüfus yoğunluğu, ana ulaşım yolları, aktif fay hatları, taşkın risk alanları ve mevcut hastanelerin erişim mesafesi katmanları çakıştırılır.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'g10-cog-u3',
+      title: 'Doğal Sistemler ve Süreçler',
+      order: 3,
+      topics: [
+        {
+          id: 'g10-cog-u3-t1',
+          unitId: 'g10-cog-u3',
+          title: 'Tektonik Süreçler, Levha Hareketleri ve İç Kuvvetler',
+          kazanimlar: [
+            'COĞ.10.3.1: Yer kabuğunun levha tektoniği yapısını ve orojenez, epirojenez, volkanizma ile depremlerin oluşumunu açıklar.',
+          ],
+          ozet:
+            'Manto içindeki konveksiyonel akımlar yer kabuğunu oluşturan levhaları hareket ettirir. Levha sınırları dağ oluşumu, volkanizma ve şiddetli depremlerin yoğunlaştığı kuşaklardır.',
+          konuAnlatimi:
+            'Yerküre çekirdek, manto ve yer kabuğundan (litosfer) oluşur. Litosfer, astenosfer üzerinde yüzen büyük levhalara bölünmüştür. Yaklaşan levhalar kıvrım dağları (Alp-Himalaya kuşağı) ve derin okyanus hendekleri oluşturur; uzaklaşan levhalar okyanus ortası sırtları ve rift vadileri açar; yanal yer değiştiren (transform) levhalar ise Kuzey Anadolu Fayı gibi büyük doğrultu atımlı fayları doğurur.\n\nİç kuvvetler enerjisini yerin iç ısısından alır: Orojenez esnek tortulların kıvrılmasıyla kıvrım dağlarını, sert tabakaların kırılmasıyla horst (yükselen) ve graben (çöken) sistemlerini oluşturur. Epirojenez geniş kara parçalarının yavaşça yükselmesi (regresyon) veya alçalmasıdır (transgresyon).',
+          anahtarKavramlar: [
+            { term: 'Levha Tektoniği', definition: 'Yer kabuğu parçalarının manto üzerindeki konveksiyonel akımlarla hareket etmesini açıklayan kuram.' },
+            { term: 'Horst ve Graben', definition: 'Kırılma (faylanma) sonucu yükselen blok horst, alçalan blok ise graben olarak adlandırılır.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Ege Bölgesi ndeki Kaz, Madra, Yunt, Bozdağlar ve Aydın dağları hangi tektonik hareketle oluşmuştur?',
+              cozum: 'Sert tabakaların kırılmasıyla oluşan kırık dağlarıdır (horst); aralarındaki Bakırçay, Gediz, Küçük ve Büyük Menderes ovaları ise graben alanlarıdır.',
+            },
+          ],
+        },
+        {
+          id: 'g10-cog-u3-t2',
+          unitId: 'g10-cog-u3',
+          title: 'Dış Kuvvetler, Aşınma-Birikme ve Yeryüzü Şekilleri',
+          kazanimlar: [
+            'COĞ.10.3.2: İklim ve kayaç yapısının mekanik ve kimyasal çözünme üzerindeki etkisini çözümler.',
+            'COĞ.10.3.3: Akarsu, rüzgâr, karstik süreç, dalga ve buzulların oluşturduğu aşınım ve birikim şekillerini Türkiye den örneklerle açıklar.',
+          ],
+          ozet:
+            'Dış kuvvetler enerjisini Güneş ten alır; iç kuvvetlerin yükselttiği yeryüzünü aşındırıp çukur alanlarda biriktirir. Türkiye de en etkili dış kuvvet akarsulardır.',
+          konuAnlatimi:
+            'Kayaçların parçalanması kurak ve sıcaklık farkının yüksek olduğu bölgelerde fiziksel (mekanik), nemli ve sıcak bölgelerde ise kimyasal çözünme biçiminde baskındır. Akarsular eğimin fazla olduğu yerlerde çentik vadi, kanyon, dev kazanı ve peribacası gibi aşınım şekilleri; eğimin azaldığı yerlerde ise birikinti konisi, dağ içi ovası, menderes ve kıyıya ulaştığında delta ovası (Çukurova, Bafra, Çarşamba) oluşturur.\n\nKalker, jips ve kaya tuzu gibi çözünebilen kayaçların yaygın olduğu Akdeniz Bölgesi nde lapya, dolin, uvala, polye, obruk ve mağara gibi karstik şekiller yaygındır (travertenler karstik birikimdir). Kurak iç bölgelerde rüzgâr mantarkaya ve kumul oluşturur; kıyılarda dalgalar falez (aşınım) ile kumsal, tombolo ve lagün (birikim) meydana getirir.',
+          anahtarKavramlar: [
+            { term: 'Delta Ovası', definition: 'Akarsuyun taşıdığı alüvyonları sığ ve gelgiti zayıf deniz kıyısında biriktirmesiyle oluşan verimli ova.' },
+            { term: 'Karstik Şekiller', definition: 'Kalker gibi suda çözünebilen kayaçların kimyasal aşınma ve çökelmesiyle oluşan yer şekilleri.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Bir akarsuyun denize döküldüğü yerde delta ovası oluşabilmesi için kıyı özelliklerinin nasıl olması gerekir?',
+              cozum: 'Kıyı sığ (kıta sahanlığı geniş) olmalı, güçlü akıntı ve yüksek gelgit bulunmamalı, akarsu bol alüvyon taşımalıdır.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'g10-cog-u4',
+      title: 'Beşerî Sistemler ve Süreçler',
+      order: 4,
+      topics: [
+        {
+          id: 'g10-cog-u4-t1',
+          unitId: 'g10-cog-u4',
+          title: 'Yerleşmelerin Kuruluşu, Dokusu ve Fonksiyonları',
+          kazanimlar: [
+            'COĞ.10.4.1: Yerleşme yeri seçiminde doğal ve beşerî faktörleri değerlendirir.',
+            'COĞ.10.4.2: Kırsal ve kentsel yerleşmeleri doku, plan ve baskın ekonomik fonksiyonlarına göre sınıflandırır.',
+          ],
+          ozet:
+            'İlk yerleşmeler su kaynakları, verimli topraklar ve ılıman iklim kuşaklarında kurulmuştur. Kırsal yerleşmeler su ve yer şekillerine göre toplu veya dağınık dokulu olur; kentler ise sanayi, liman, turizm, idari veya eğitim gibi baskın işlevlerle öne çıkar.',
+          konuAnlatimi:
+            'Su kaynaklarının sınırlı, arazinin düz olduğu İç Anadolu ve Güneydoğu Anadolu da kırsal yerleşmeler su başlarında toplu doku gösterir. Arazinin engebeli, su kaynaklarının her yerde bol olduğu Doğu Karadeniz de ise evler birbirinden uzaklaşarak dağınık yerleşme dokusu oluşturur.\n\nKent yerleşmeleri yalnızca nüfus büyüklüğüyle değil, iş bölümü ve sundukları hizmetlerle kır yerleşmelerinden ayrılır. Ankara idari, İzmit ve Gaziantep sanayi, İzmir ve Mersin liman-ticaret, Antalya turizm, Zonguldak ve Soma maden fonksiyonlarıyla belirginleşir; İstanbul gibi metropoller ise birden fazla küresel fonksiyonu aynı anda taşır.',
+          anahtarKavramlar: [
+            { term: 'Dağınık Yerleşme', definition: 'Engebeli arazi ve bol su kaynakları nedeniyle konutların birbirinden uzak konumlandığı kırsal doku.' },
+            { term: 'Kentsel Fonksiyon', definition: 'Bir şehrin büyümesini ve çevresine etkisini belirleyen baskın ekonomik veya yönetsel işlev.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Doğu Karadeniz de dağınık, İç Anadolu da toplu kırsal yerleşme görülmesinin iki temel doğal nedeni nedir?',
+              cozum: 'Yer şekilleri (engebeli vs düz) ve su kaynaklarının dağılışı (her yerde bol vs belirli noktalarda sınırlı).',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'g10-cog-u5',
+      title: 'Ekonomik Faaliyetler ve Etkileri',
+      order: 5,
+      topics: [
+        {
+          id: 'g10-cog-u5-t1',
+          unitId: 'g10-cog-u5',
+          title: 'Ekonomik Sektörler ve Türkiye Ekonomisinin Sektörel Dağılımı',
+          kazanimlar: [
+            'COĞ.10.5.1: Birincil, ikincil, üçüncül, dördüncül ve beşincil ekonomik faaliyetleri ayırt eder.',
+            'COĞ.10.5.2: Aktif nüfusun sektörlere dağılımı ile ülkelerin gelişmişlik düzeyi arasındaki ilişkiyi Türkiye verileriyle yorumlar.',
+          ],
+          ozet:
+            'Ülkeler geliştikçe çalışan nüfus içinde tarım (birincil) sektörünün payı azalır; sanayi (ikincil), hizmet (üçüncül) ve bilgi-yazılım (dördüncül) sektörlerinin payı artar.',
+          konuAnlatimi:
+            'Ekonomik faaliyetler doğadan doğrudan ürün elde edilen birincil (tarım, hayvancılık, ormancılık, balıkçılık, madencilik), hammaddeyi işleyen ikincil (sanayi, inşaat, enerji üretimi), doğrudan hizmet sunan üçüncül (ticaret, ulaşım, eğitim, sağlık, turizm), bilgi işleme ve Ar-Ge odaklı dördüncül (yazılım, veri analitiği, grafik tasarım) ile üst düzey karar mekanizmalarını içeren beşincil (CEO, kamu üst yöneticileri) sektörlere ayrılır.\n\nCumhuriyet in ilk yıllarında Türkiye de çalışan nüfusun büyük bölümü tarımda iken sanayileşme ve kentleşmeyle birlikte günümüzde hizmet sektörü ilk sıraya, sanayi ikinci sıraya yerleşmiş, tarımın istihdam payı belirgin biçimde gerilemiştir. Tarımda istihdam azalmasına karşın modern yöntemlerle toplam üretim artışı sağlanabilmektedir.',
+          anahtarKavramlar: [
+            { term: 'Birincil Sektör', definition: 'Doğadan doğrudan hammadde ve gıda elde edilen tarım, hayvancılık, balıkçılık ve madencilik.' },
+            { term: 'Dördüncül Sektör', definition: 'Yazılım, bilgi teknolojileri, Ar-Ge ve veri işlemeye dayalı bilgi ekonomisi faaliyetleri.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Çalışan nüfusunun %65 i birincil, %15 i ikincil ve %20 si üçüncül sektörde yer alan bir ülkenin gelişmişlik durumu hakkında ne söylenebilir?',
+              cozum: 'Tarımda çalışan oranının çok yüksek, sanayi ve hizmet payının düşük olması ülkenin gelişmekte olan veya az gelişmiş bir ekonomik yapıya sahip olduğunu gösterir.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'g10-cog-u6',
+      title: 'Afetler ve Sürdürülebilir Çevre',
+      order: 6,
+      topics: [
+        {
+          id: 'g10-cog-u6-t1',
+          unitId: 'g10-cog-u6',
+          title: 'Afet Türleri, Risk Yönetimi ve Afetlere Dirençli Yaşam Alanları',
+          kazanimlar: [
+            'COĞ.10.6.1: Jeolojik, klimatolojik-meteorolojik, hidrolojik ve biyolojik afetlerin oluşum mekanizmalarını açıklar.',
+            'COĞ.10.6.2: Afet öncesi risk azaltma, hazırlık ve dirençli kent planlaması ilkelerini değerlendirir.',
+          ],
+          ozet:
+            'Doğa olayı yerleşim ve insan yaşamını zarara uğrattığında afete dönüşür. Etkin afet yönetimi yalnızca kriz anında kurtarma değil, afet öncesinde zemin etüdü, yönetmeliğe uygun yapı ve risk azaltma çalışmaları gerektirir.',
+          konuAnlatimi:
+            'Deprem, tsunami ve volkanizma jeolojik; sel, taşkın ve çığ hidrolojik/meteorolojik; kuraklık, fırtına ve aşırı sıcaklık dalgaları klimatolojik kökenlidir. Heyelan (kütle hareketi) eğimli, killi tabakalı ve yağışlı yamaçlarda (örneğin Karadeniz) görülür; ağaçlandırma yüzeysel erozyonu önler ancak derin heyelanı tek başına durduramaz, bunun için drenaj ve istinat mühendisliği gerekir.\n\nBütünleşik afet yönetimi iki aşamadan oluşur: Afet öncesi risk yönetimi (mikrobölgeleme, fay zonlarına yapı yapmama, dere yataklarını açık bırakma, deprem yönetmeliğine uyma, erken uyarı) ve afet sonrası kriz yönetimi (arama-kurtarma, geçici barınma, iyileştirme). Risk yönetimine yapılan yatırım can ve mal kaybını en düşük düzeye indirir.',
+          anahtarKavramlar: [
+            { term: 'Risk Yönetimi', definition: 'Afet gerçekleşmeden önce tehlikeyi belirleyip zarar azaltma ve hazırlık önlemlerini alma süreci.' },
+            { term: 'Heyelan vs Erozyon', definition: 'Heyelan eğimli yamaçtaki toprak-kaya kütlesinin topluca kayması, erozyon ise üst toprağın su ve rüzgârla yavaşça taşınmasıdır.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Erozyonu önlemede çok etkili olan ağaçlandırma, neden tek başına büyük bir heyelanı durduramaz?',
+              cozum: 'Ağaç kökleri yüzeysel toprağı tutar; oysa heyelanda ana kayanın üzerindeki suya doymuş kalın killi kütle derin kayma düzlemi boyunca ağaçlarla birlikte kayabilir.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'g10-cog-u7',
+      title: 'Bölgeler, Ülkeler ve Küresel Bağlantılar',
+      order: 7,
+      topics: [
+        {
+          id: 'g10-cog-u7-t1',
+          unitId: 'g10-cog-u7',
+          title: 'Bölge Kavramı, Küresel Ağlar ve Türk Kültürünün Mekânsal Özellikleri',
+          kazanimlar: [
+            'COĞ.10.7.1: Şekilsel (doğal-beşerî) ve işlevsel bölge türlerini, sınırlarının değişim hızıyla birlikte ayırt eder.',
+            'COĞ.10.7.2: Türk kültürünün doğuş alanını, yayılışını ve mekâna yansıyan somut mirasını açıklar.',
+          ],
+          ozet:
+            'Doğal şekilsel bölgelerin sınırları (dağlık, iklim bölgeleri) çok yavaş değişirken beşerî ve işlevsel bölgelerin sınırları (sanayi, yönetim, hizmet bölgeleri) kısa sürede değişebilir.',
+          konuAnlatimi:
+            'Bölgeler şekilsel (doğal ve beşerî) ve işlevsel (yönetim, hizmet, istatistik, planlama) olarak ikiye ayrılır. Akdeniz iklim bölgesi veya Himalaya dağlık bölgesi doğal şekilsel bölgedir ve sınırları keskin değil kademeli geçişlidir. Avrupa Birliği veya GAP (Güneydoğu Anadolu Projesi) bölgesi ise beşerî-işlevsel bölgelerdir ve siyasi-ekonomik kararlarla hızla değişebilir.\n\nOrta Asya bozkırlarında göçebe yaşam, hayvancılık ve konargöçer çadır kültürüyle biçimlenen Türk kültürü; Anadolu, Balkanlar, Kafkasya ve Orta Doğu ya yayılarak yerleşik mimariyle (kervansaray, külliye, köprü, çeşme, halı-kilim dokumacılığı) birleşmiş ve geniş bir coğrafyada ortak kültürel izler bırakmıştır.',
+          anahtarKavramlar: [
+            { term: 'İşlevsel Bölge', definition: 'Bir merkez etrafında yönetim, hizmet veya kalkınma planlaması amacıyla örgütlenmiş bölge (örneğin GAP, belediye hizmet alanı).' },
+            { term: 'Kültür Ocağı', definition: 'Bir kültürün ilk ortaya çıkıp kimlik kazandığı coğrafi kaynak alan.' },
+          ],
+          ornekler: [
+            {
+              soru: 'Dağlık bölge ile sanayi bölgesinin sınır değişim hızlarını karşılaştırınız.',
+              cozum: 'Dağlık bölge doğal faktörlere bağlı olduğundan sınırları jeolojik zaman ölçeğinde çok yavaş değişir; sanayi bölgesi ise yeni yatırımlar veya kapanmalarla birkaç yıl içinde genişleyip daralabilir.',
+            },
+          ],
+        },
+      ],
+    },
+  ],
+  questions: [
+    {
+      id: 'g10-cog-q1',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u2',
+      topicId: 'g10-cog-u2-t1',
+      kazanimCode: 'COĞ.10.2.1',
+      difficulty: 'kazanim',
+      stem: 'Coğrafi Bilgi Sistemleri (CBS) içinde akarsu ağı, demiryolu güzergâhı ve aktif fay hatları aşağıdaki mekânsal veri türlerinden hangisiyle temsil edilir?',
+      options: [
+        { key: 'A', text: 'Nokta' },
+        { key: 'B', text: 'Çizgi' },
+        { key: 'C', text: 'Alan (Poligon)' },
+        { key: 'D', text: 'Sayısal tablo' },
+        { key: 'E', text: 'Metin belgesi' },
+      ],
+      correctKey: 'B',
+      solutionSteps: [
+        'CBS de uzunluğu olup genişliği harita ölçeğinde ihmal edilen doğrusal unsurlar (akarsu, yol, fay hattı, boru hattı) çizgi (line) verisi olarak kaydedilir.',
+        'Okul/istasyon nokta, göl/orman/ilçe sınırı ise alan (poligon) verisidir.',
+      ],
+      hint: 'Yol ve akarsu gibi doğrusal uzanan coğrafi unsurları düşünün.',
+      tags: ['cbs', 'mekansal-teknoloji'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q2',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u5',
+      topicId: 'g10-cog-u5-t1',
+      kazanimCode: 'COĞ.10.5.1',
+      difficulty: 'kazanim',
+      stem: 'Aşağıdaki meslek veya faaliyet alanlarından hangisi dördüncül ekonomik faaliyet grubunda yer alır?',
+      options: [
+        { key: 'A', text: 'Buğday tarımı' },
+        { key: 'B', text: 'Otomobil fabrikasında montaj' },
+        { key: 'C', text: 'Yapay zekâ ve yazılım geliştirme' },
+        { key: 'D', text: 'Kömür madenciliği' },
+        { key: 'E', text: 'Şehirlerarası otobüs şoförlüğü' },
+      ],
+      correctKey: 'C',
+      solutionSteps: [
+        'Buğday tarımı ve madencilik birincil, fabrika montajı ikincil, ulaşım (şoförlük) üçüncül sektördür.',
+        'Yazılım geliştirme, veri analitiği ve Ar-Ge dördüncül (bilgi) ekonomik faaliyetlerdir.',
+      ],
+      hint: 'Dördüncül sektör bilgi işleme, yazılım ve araştırma-geliştirmeyi kapsar.',
+      tags: ['ekonomik-sektorler'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q3',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t1',
+      kazanimCode: 'COĞ.10.3.1',
+      difficulty: 'standart',
+      stem: 'Şekilde gösterilen kırılma (faylanma) mekanizmasında I numaralı yükselen blok ve II numaralı çöken blok aşağıdakilerden hangisinde doğru adlandırılmıştır?',
+      svgDiagram: `<svg viewBox="0 0 280 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Horst ve Graben kesiti"><polygon points="20,45 95,45 105,115 20,115" fill="none" stroke="currentColor" stroke-width="1.8"/><polygon points="95,75 185,75 175,115 105,115" fill="none" stroke="currentColor" stroke-width="1.8"/><polygon points="185,45 260,45 260,115 175,115" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="52" y="36" font-size="13" fill="currentColor">I</text><text x="136" y="66" font-size="13" fill="currentColor">II</text><text x="218" y="36" font-size="13" fill="currentColor">I</text><text x="98" y="102" font-size="10" fill="currentColor">Fay</text></svg>`,
+      options: [
+        { key: 'A', text: 'I: Antiklinal, II: Senklinal' },
+        { key: 'B', text: 'I: Horst, II: Graben' },
+        { key: 'C', text: 'I: Kaldera, II: Maar' },
+        { key: 'D', text: 'I: Delta, II: Haliç' },
+        { key: 'E', text: 'I: Polye, II: Obruk' },
+      ],
+      correctKey: 'B',
+      solutionSteps: [
+        'Sert tabakaların yan basınçlarla kırılması sonucu yükselen kütlelere horst, fay hatları boyunca çöken çukur alanlara graben denir.',
+        'Antiklinal ve senklinal esnek tabakaların kıvrılmasıyla oluşur.',
+      ],
+      hint: 'Kırık dağlarında yüksekte kalan blok ile alçakta kalan ova bloklarının adını hatırlayın.',
+      tags: ['ic-kuvvetler', 'orojenez'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q4',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t2',
+      kazanimCode: 'COĞ.10.3.3',
+      difficulty: 'standart',
+      stem: 'Aşağıdaki yer şekillerinden hangisi karstik aşınım süreçleri sonucunda oluşmuştur?',
+      options: [
+        { key: 'A', text: 'Bafra Delta Ovası' },
+        { key: 'B', text: 'Kapıdağ Yarımadası (Tombolo)' },
+        { key: 'C', text: 'Cennet-Cehennem Obrukları' },
+        { key: 'D', text: 'Pamukkale Travertenleri' },
+        { key: 'E', text: 'Ürgüp Peribacaları' },
+      ],
+      correctKey: 'C',
+      solutionSteps: [
+        'Obruklar, yer altı mağara tavanlarının çökmesiyle oluşan karstik aşınım şekilleridir.',
+        'Pamukkale travertenleri karstik birikim, Bafra akarsu birikimi, Kapıdağ dalga birikimi, peribacaları ise sel sularının tüf aşındırmasıdır.',
+      ],
+      hint: 'Traverten birikim şeklidir; soruda karstik aşınım şekli isteniyor.',
+      tags: ['karstik', 'dis-kuvvetler'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q5',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u4',
+      topicId: 'g10-cog-u4-t1',
+      kazanimCode: 'COĞ.10.4.2',
+      difficulty: 'yeni_nesil',
+      stem: 'Bir araştırma ekibi incelediği K yöresinde kırsal evlerin birbirinden yüzlerce metre uzakta, dik yamaçlara serpiştirilmiş olduğunu ve her evin yakınında akarsu veya kaynak bulunduğunu kaydetmiştir. K yöresinin Türkiye de aşağıdaki alanlardan hangisinde yer alması en olasıdır?',
+      options: [
+        { key: 'A', text: 'Konya Ovası' },
+        { key: 'B', text: 'Şanlıurfa Platosu' },
+        { key: 'C', text: 'Doğu Karadeniz Kıyı Kesimi' },
+        { key: 'D', text: 'Tuz Gölü Çevresi' },
+        { key: 'E', text: 'Ergene Havzası' },
+      ],
+      correctKey: 'C',
+      solutionSteps: [
+        'Evlerin birbirinden uzaklaşması dağınık kırsal yerleşme dokusunu gösterir.',
+        'Dağınık yerleşme engebeli arazi ve her yerde bol su kaynağı gerektirir; Türkiye de en belirgin örneği Doğu Karadeniz dir.',
+      ],
+      hint: 'Engebeli arazi + bol yağış ve su kaynağı = dağınık yerleşme.',
+      tags: ['yerlesme', 'daginik-doku'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q6',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u6',
+      topicId: 'g10-cog-u6-t1',
+      kazanimCode: 'COĞ.10.6.2',
+      difficulty: 'yeni_nesil',
+      stem: 'Bir belediye taşkın riskini azaltmak amacıyla şu kararları alıyor: (I) Dere yatağına yapılmış ruhsatsız yapıları kaldırmak, (II) Dere kenarlarını geçirgen yeşil kuşak olarak düzenlemek, (III) Yağış sensörleriyle erken uyarı sistemi kurmak. Bu çalışmalar afet yönetiminin hangi aşaması kapsamındadır?',
+      options: [
+        { key: 'A', text: 'Yalnızca afet sonrası kurtarma' },
+        { key: 'B', text: 'Afet öncesi risk yönetimi ve zarar azaltma' },
+        { key: 'C', text: 'Geçici barınma ve çadır kent kurma' },
+        { key: 'D', text: 'Hasar tespit ve enkaz kaldırma' },
+        { key: 'E', text: 'Sadece acil tıbbi müdahale' },
+      ],
+      correctKey: 'B',
+      solutionSteps: [
+        'Dere yataklarının açılması, geçirgen yüzeylerin artırılması ve erken uyarı sistemleri afet gerçekleşmeden önce zararı önlemeye dönük risk yönetimi (hazırlık ve zarar azaltma) uygulamalarıdır.',
+      ],
+      hint: 'Afet olmadan önce alınan yapısal ve planlama önlemlerini düşünün.',
+      tags: ['afet-yonetimi', 'risk-azaltma'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q7',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u7',
+      topicId: 'g10-cog-u7-t1',
+      kazanimCode: 'COĞ.10.7.1',
+      difficulty: 'derece',
+      stem: 'Aşağıdaki bölge eşleştirmelerinden hangisinde birinci bölgenin sınırları doğal süreçlere bağlı olduğu için çok yavaş değişirken, ikinci bölgenin sınırları insan kararlarıyla kısa sürede değişebilir?',
+      options: [
+        { key: 'A', text: 'Avrupa Birliği Bölgesi - Akdeniz İklim Bölgesi' },
+        { key: 'B', text: 'Kuzey Anadolu Dağlık Bölgesi - GAP Kalkınma Bölgesi' },
+        { key: 'C', text: 'İstanbul Sanayi Bölgesi - NATO Savunma Bölgesi' },
+        { key: 'D', text: 'Amazon Yağmur Ormanları - Himalaya Dağlık Bölgesi' },
+        { key: 'E', text: 'Türkiye Büyükşehir Belediyeleri - Doğu Karadeniz Tarım Bölgesi' },
+      ],
+      correctKey: 'B',
+      solutionSteps: [
+        'Birinci bölge doğal şekilsel, ikinci bölge beşerî veya işlevsel olmalıdır.',
+        'Kuzey Anadolu Dağlık Bölgesi doğal şekilsel bölgedir ve sınırları milyonlarca yılda değişir. GAP (Güneydoğu Anadolu Projesi) ise işlevsel kalkınma bölgesidir ve idari kararla sınırları hemen değiştirilebilir.',
+      ],
+      hint: 'İlk sırada doğal şekilsel, ikinci sırada beşerî/işlevsel bir bölge arayın.',
+      tags: ['bolge-kavrami', 'derece'],
+      source: 'core',
+    },
+    {
+      id: 'g10-cog-q8',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t2',
+      kazanimCode: 'COĞ.10.3.2',
+      difficulty: 'derece',
+      stem: 'İki farklı bölgeden alınan özdeş granit kayaç örneklerinden X bölgesindeki kayaçların keskin parçalar halinde ufalandığı, Y bölgesindeki kayaçların ise mineral yapısının bozularak kile dönüştüğü gözlenmiştir. X ve Y bölgelerinin iklim özellikleri sırasıyla nasıl olmalıdır?',
+      options: [
+        { key: 'A', text: 'X: Nemli ve ılıman, Y: Kurak ve günlük sıcaklık farkı yüksek' },
+        { key: 'B', text: 'X: Kurak ve günlük sıcaklık farkı yüksek, Y: Sıcak ve bol yağışlı' },
+        { key: 'C', text: 'X: Ekvatoral yağmur kuşağı, Y: Kutup kuşağı' },
+        { key: 'D', text: 'X: Her mevsim yağışlı, Y: Çöl iklimi' },
+        { key: 'E', text: 'Her iki bölgede de sıcaklık ve yağış koşulları aynıdır' },
+      ],
+      correctKey: 'B',
+      solutionSteps: [
+        'Kayacın kimyasal yapısı değişmeden keskin parçalara ayrılması fiziksel (mekanik) çözünmedir; nemin az, günlük sıcaklık farkının yüksek olduğu kurak (çöl/karasal) bölgelerde baskındır.',
+        'Minerallerin su ve sıcaklıkla bozularak kile dönüşmesi kimyasal çözünmedir; sıcak ve bol yağışlı nemli bölgelerde hızlı gerçekleşir.',
+      ],
+      hint: 'Fiziksel çözünme sıcaklık farkı ve kuraklık, kimyasal çözünme su ve sıcaklık ister.',
+      tags: ['cozunme', 'iklim-kayac', 'derece'],
+      source: 'core',
+    },
+  ],
+  openEndedQuestions: [
+    {
+      id: 'g10-cog-oe1',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t1',
+      kazanimCode: 'COĞ.10.3.1',
+      prompt: 'Türkiye nin genç oluşumlu bir ülke olması ve Alp-Himalaya tektonik kuşağında yer almasının yer şekilleri, deprem riski ve jeotermal kaynaklar üzerindeki etkilerini açıklayınız.',
+      maxPoints: 15,
+      rubric: [
+        { step: 'Ortalama yükseltinin fazla ve engebeli olması (kıvrım ve kırık dağları)', points: 5 },
+        { step: 'Kuzey, Doğu ve Batı Anadolu fay hatları nedeniyle tektonik deprem riskinin yüksekliği', points: 5 },
+        { step: 'Kırıklı yapıya bağlı sıcak su (kaplıca) ve jeotermal enerji potansiyelinin zenginliği', points: 5 },
+      ],
+      modelAnswer:
+        'Türkiye 3. ve 4. jeolojik zamanlarda toptan yükselmiş genç bir kara kütlesi olduğundan ortalama yükseltisi fazla, eğimli ve engebeli bir yapıya sahiptir. Avrasya, Arap ve Afrika levhalarının sıkıştırmasıyla oluşan Kuzey Anadolu, Doğu Anadolu ve Batı Anadolu fay sistemleri ülkeyi yüksek deprem riski altında bırakır. Aynı kırıklı tektonik yapı yer altındaki sıcak suların yüzeye ulaşmasını kolaylaştırdığından Türkiye kaplıca ve jeotermal enerji potansiyeli bakımından da zengindir.',
+    },
+    {
+      id: 'g10-cog-oe2',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u5',
+      topicId: 'g10-cog-u5-t1',
+      kazanimCode: 'COĞ.10.5.2',
+      prompt: 'Türkiye de 1927 den günümüze aktif nüfusun ekonomik sektörlere dağılımında yaşanan değişimi özetleyiniz ve bu değişimin iki temel nedenini açıklayınız.',
+      maxPoints: 10,
+      rubric: [
+        { step: 'Tarım (birincil) istihdam payının belirgin biçimde düşüp hizmet ve sanayi payının yükseldiğinin yazılması', points: 4 },
+        { step: 'Tarımda makineleşme, sanayileşme ve kırdan kente göç gibi iki geçerli nedenin açıklanması', points: 6 },
+      ],
+      modelAnswer:
+        '1927 yılında çalışan nüfusun yaklaşık %80 i tarım sektöründe yer alırken günümüzde hizmet sektörü en büyük paya ulaşmış, sanayi ikinci sıraya çıkmış ve tarımın istihdam payı %20 nin altına gerilemiştir. Bu dönüşümün başlıca nedenleri tarımda makineleşmenin insan gücü ihtiyacını azaltması, kentlerde sanayi ve hizmet iş kollarının hızla büyümesi ve buna bağlı olarak kırdan kente yoğun göç yaşanmasıdır.',
+    },
+    {
+      id: 'g10-cog-oe3',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u6',
+      topicId: 'g10-cog-u6-t1',
+      kazanimCode: 'COĞ.10.6.1',
+      prompt: 'Türkiye de heyelan olaylarının en fazla Karadeniz Bölgesi nde ve özellikle ilkbahar aylarında görülmesinin doğal nedenlerini açıklayınız.',
+      maxPoints: 10,
+      rubric: [
+        { step: 'Yüksek eğim ve suya doyunca kayganlaşan killi tabaka yapısının belirtilmesi', points: 5 },
+        { step: 'İlkbaharda kar erimeleri ve yağışlarla toprağın suya doyarak ağırlaşmasının açıklanması', points: 5 },
+      ],
+      modelAnswer:
+        'Karadeniz Bölgesi nde yamaç eğimi yüksektir ve tabakalar arasında suyu emdiğinde kayganlaşan killi toprak katmanları yaygındır. Yıl boyu yüksek yağış alan bölgede özellikle ilkbahar aylarında kar erimelerinin de eklenmesiyle toprak suya tamamen doyar, ağırlığı artar ve eğim doğrultusunda topluca kayarak heyelan oluşturur.',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'g10-cog-fc1',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u1',
+      topicId: 'g10-cog-u1-t1',
+      front: 'Coğrafyayı diğer bilimlerden ayıran temel araştırma ilkesi nedir?',
+      back: 'Dağılış ilkesi (olayların yeryüzündeki yatay, dikey ve zamansal yayılışını harita üzerinde inceleme).',
+      hint: 'Nedensellik ve karşılıklı ilgi diğer bilimlerde de vardır, bu ilke coğrafyaya özgüdür.',
+      tags: ['cografya-ilkeleri'],
+    },
+    {
+      id: 'g10-cog-fc2',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u2',
+      topicId: 'g10-cog-u2-t1',
+      front: 'CBS (Coğrafi Bilgi Sistemleri) ile Uzaktan Algılama nasıl birlikte çalışır?',
+      back: 'Uzaktan algılama uydu ve hava araçlarıyla yeryüzünden ham görüntü/veri toplar; CBS bu verileri katmanlar halinde depolayıp analiz ve haritalama yapar.',
+      hint: 'Biri veri toplama tekniği, diğeri katmanlı analiz sistemidir.',
+      tags: ['cbs', 'uzaktan-algilama'],
+    },
+    {
+      id: 'g10-cog-fc3',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t1',
+      front: 'Epirojenezde deniz ilerlemesi ve deniz gerilemesi hangi terimlerle adlandırılır?',
+      back: 'Kara alçalırken denizin karaya ilerlemesi transgresyon, kara yükselirken denizin çekilmesi regresyon olarak adlandırılır.',
+      hint: 'Transgresyon = ilerleme, Regresyon = gerileme.',
+      tags: ['epirojenez', 'ic-kuvvetler'],
+    },
+    {
+      id: 'g10-cog-fc4',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t2',
+      front: 'Başlıca karstik aşınım şekilleri küçükten büyüğe nasıl sıralanır?',
+      back: 'Lapya -> Dolin -> Uvala -> Polye (ayrıca obruk ve mağaralar).',
+      hint: 'Lapya en küçük oluklar, polye ise geniş tarım yapılabilen karstik ovalardır.',
+      tags: ['karstik'],
+    },
+    {
+      id: 'g10-cog-fc5',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u3',
+      topicId: 'g10-cog-u3-t2',
+      front: 'Akarsuyun hem aşınım hem birikim yaptığı iki tipik şekil hangileridir?',
+      back: 'Menderes (büklüm) ve Seki (taraça).',
+      hint: 'Mendereste dış bükey kıyı aşınır, iç bükey kıyı birikir.',
+      tags: ['akarsu', 'dis-kuvvetler'],
+    },
+    {
+      id: 'g10-cog-fc6',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u4',
+      topicId: 'g10-cog-u4-t1',
+      front: 'Kırsal yerleşmelerde toplu yerleşme dokusu hangi doğal koşullarda ortaya çıkar?',
+      back: 'Su kaynaklarının sınırlı, yağışın az ve arazinin düz veya az engebeli olduğu yerlerde (örneğin İç Anadolu).',
+      hint: 'Evler ortak su kaynağı etrafında toplanır.',
+      tags: ['yerlesme'],
+    },
+    {
+      id: 'g10-cog-fc7',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u6',
+      topicId: 'g10-cog-u6-t1',
+      front: 'Erozyon ile heyelan arasındaki temel fark nedir?',
+      back: 'Erozyon toprağın verimli üst katmanının su ve rüzgârla yavaşça taşınmasıdır; heyelan ise eğimli yamaçtaki büyük toprak-kaya kütlesinin ani kaymasıdır.',
+      hint: 'Biri yavaş toprak kaybı, diğeri ani kütle hareketidir.',
+      tags: ['afetler', 'erozyon', 'heyelan'],
+    },
+    {
+      id: 'g10-cog-fc8',
+      grade: 10,
+      curriculumVersion: 'maarif_2024',
+      subjectId: 'cografya',
+      unitId: 'g10-cog-u7',
+      topicId: 'g10-cog-u7-t1',
+      front: 'Doğal şekilsel bölgeler ile beşerî/işlevsel bölgelerin sınır özelliği nasıl farklılaşır?',
+      back: 'Doğal bölgelerin sınırları kademeli geçişlidir ve çok yavaş değişir; beşerî ve işlevsel bölgelerin sınırları çoğunlukla keskindir ve insan kararlarıyla hızla değişebilir.',
+      hint: 'İklim sınırı kademeli, ülke veya proje sınırı keskindir.',
+      tags: ['bolgeler'],
+    },
+  ],
+};

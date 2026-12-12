@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /ayarlar
+
+Sitemap: https://dershane.bozkiredu.org/sitemap.xml
