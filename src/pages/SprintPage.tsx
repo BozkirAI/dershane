@@ -168,18 +168,16 @@ export function SprintPage() {
 
   useEffect(() => {
     if (phase !== 'running') return;
+    if (secondsLeft <= 0) {
+      finishRun();
+      return;
+    }
     const intervalId = window.setInterval(() => {
-      setSecondsLeft((prev) => {
-        if (prev <= 1) {
-          finishRun();
-          return 0;
-        }
-        return prev - 1;
-      });
+      setSecondsLeft((prev) => (prev <= 1 ? 0 : prev - 1));
     }, 1000);
 
     return () => window.clearInterval(intervalId);
-  }, [phase, finishRun]);
+  }, [phase, secondsLeft, finishRun]);
 
   const buildMixedDeck = useCallback(
     async (targetGrade: Grade, targetSubject: SubjectId | 'all') => {
@@ -240,24 +238,24 @@ export function SprintPage() {
 
   const advanceToNextQuestion = useCallback(() => {
     setFeedback(null);
-    setDeckIndex((prev) => {
-      const next = prev + 1;
-      if (next >= deck.length) {
-        const fresh = generateParametricSet({
-          grade,
-          subjectId: subjectId === 'all' ? undefined : subjectId,
-          count: 12,
-          seed: (Date.now() + next * 97) & 0x7fffffff,
-        });
-        if (fresh.length > 0) {
-          setDeck((cur) => [...cur, ...fresh]);
-          return next;
-        }
-        return 0;
+    const next = deckIndex + 1;
+    if (next >= deck.length) {
+      const fresh = generateParametricSet({
+        grade,
+        subjectId: subjectId === 'all' ? undefined : subjectId,
+        count: 12,
+        seed: (Date.now() + next * 97) & 0x7fffffff,
+      });
+      if (fresh.length > 0) {
+        setDeck((cur) => [...cur, ...fresh]);
+        setDeckIndex(next);
+        return;
       }
-      return next;
-    });
-  }, [deck.length, grade, subjectId]);
+      setDeckIndex(0);
+      return;
+    }
+    setDeckIndex(next);
+  }, [deckIndex, deck.length, grade, subjectId]);
 
   const currentQuestion: Question | null =
     phase === 'running' ? (deck[deckIndex] ?? null) : null;
