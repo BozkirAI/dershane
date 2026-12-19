@@ -37,19 +37,19 @@ import { LandingPage } from './LandingPage';
 
 const HOME_FAQ = [
   {
-    question: 'Online Dershane ücretli mi veya üyelik gerektiriyor mu?',
+    question: 'BozkırEdu Dershane ücretli mi veya üyelik gerektiriyor mu?',
     answer:
-      'Hayır. Online Dershane tamamen ücretsiz, açık kaynaklı ve yerel önceliklidir. Hesap açmadan tüm derslere, sorulara ve araçlara erişebilirsiniz.',
+      'Hayır. BozkırEdu Dershane tamamen ücretsiz, açık kaynaklı ve bağımsız bir bireysel çalışma aracıdır. Hesap açmadan tüm derslere, çalışma denemelerine ve araçlara erişebilirsiniz.',
   },
   {
     question: 'Hangi sınıf ve okul türlerini kapsıyor?',
     answer:
-      'Platform yalnızca 9, 10 ve 11. sınıf Anadolu Lisesi ve Fen Lisesi müfredatlarını kapsar. 9 ve 10. sınıflar Türkiye Yüzyılı Maarif Modeline, 11. sınıf ise mevcut AYT temelli müfredata uygundur.',
+      'Platform yalnızca 9, 10 ve 11. sınıf Anadolu Lisesi ve Fen Lisesi için Türkiye Yüzyılı Maarif Modeli / MEB konularıyla uyumlu bağımsız çalışma içeriği sunar; resmî MEB kurumu veya özel öğretim kurumu değildir.',
   },
   {
     question: 'Verilerim nerede saklanıyor?',
     answer:
-      'Çözülen sorular, hata kutusu, flashkart tekrarları ve Pomodoro kayıtları yalnızca kendi cihazınızda IndexedDB ve localStorage içinde saklanır; istediğiniz zaman JSON olarak yedekleyebilirsiniz.',
+      'Varsayılan yerel modda 0 KB bulut yüklemesi vardır; çözülen sorular, hata kutusu, flashkart tekrarları ve Pomodoro kayıtları yalnızca kendi cihazınızda IndexedDB ve localStorage içinde saklanır; istediğiniz zaman JSON olarak yedekleyebilirsiniz.',
   },
 ];
 

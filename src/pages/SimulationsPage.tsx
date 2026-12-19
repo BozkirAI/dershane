@@ -10,6 +10,7 @@ import {
   IconFlask,
   IconRotateCw,
   IconSearch,
+  IconShield,
   SvgStage,
   Tabs,
 } from '../components/ui';
@@ -651,7 +652,16 @@ export function SimulationsPage() {
           }
         />
       ) : (
-        <Card variant="elevated" padding="md">
+        <div className="stack-sm">
+          <div className="ds-callout" role="note">
+            <IconShield size={16} />
+            <span className="text-xs">
+              <strong>Harici Bağlantı Gizlilik Notu:</strong> Harici bağlantılar
+              (PhET / GeoGebra) açıldığında ilgili üçüncü taraf sitenin gizlilik
+              politikası geçerlidir.
+            </span>
+          </div>
+          <Card variant="elevated" padding="md">
           <div className="ds-ledger">
             {filteredExternal.map((item) => (
               <div
@@ -693,6 +703,7 @@ export function SimulationsPage() {
             ))}
           </div>
         </Card>
+        </div>
       )}
     </div>
   );

@@ -37,27 +37,31 @@ export function LegalPage() {
         </p>
       </header>
 
-      {/* 1. MEB / ÖSYM / MEBİ Non-Affiliation Disclaimer */}
+      {/* 1. MEB / 5580 Non-Affiliation Disclaimer (TR & EN) */}
       <section className="ds-panel stack-sm" aria-labelledby="meb-feragat-baslik">
         <div className="cluster-sm">
           <IconAlertTriangle size={18} />
           <h2 id="meb-feragat-baslik" style={{ fontSize: 'var(--text-lg)' }}>
-            Resmî Kurum Bağımsızlık Bildirimi (MEB Feragatnamesi)
+            Resmî Kurum Bağımsızlık Bildirimi (5580 Sayılı Kanun &amp; MEB Şerhi)
           </h2>
         </div>
         <p className="text-sm prose">
-          <strong>BozkırEdu Dershane</strong>; Türkiye Cumhuriyeti Millî Eğitim Bakanlığı
-          (MEB), Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM), Eğitim Bilişim Ağı (EBA), OGM
-          Materyal veya MEBİ ile <strong>hiçbir resmî bağı, kurumsal ortaklığı, sponsorluğu
-          veya temsili bulunmayan</strong> bağımsız ve gönüllü bir açık kaynak eğitim
-          projesidir.
+          <strong>BozkırEdu Dershane</strong>, T.C. Millî Eğitim Bakanlığı (MEB) veya
+          herhangi bir resmi kurum ile bağlantılı değildir; 5580 sayılı Kanun kapsamında
+          ticari/özel öğretim kurumu (kurs/dershane) hizmeti sunmaz. Tamamen ücretsiz,
+          açık kaynak ve bağımsız bir bireysel çalışma aracıdır.
+        </p>
+        <p className="text-sm text-muted prose" lang="en">
+          BozkırEdu Dershane is not affiliated with the Ministry of National Education
+          (MEB) or any official authority, and does not operate as a licensed tutoring
+          institution. It is a free, open-source, independent self-study tool.
         </p>
         <p className="text-sm text-muted prose">
-          9 ve 10. sınıflar için Türkiye Yüzyılı Maarif Modeli, 11. sınıflar için AYT
-          temelli müfredat başlıkları yalnızca eğitim amaçlı referans çerçevesi olarak
-          kullanılmıştır. Sitedeki tüm konu özetleri, anlatımlar, çoktan seçmeli sorular,
-          parametrik soru şablonları, yazılı rubrikleri ve SVG simülasyonlar özgün olarak
-          yazılmıştır; MEB veya ticari yayınevlerine ait telifli soru metinleri kopyalanmaz.
+          Platformdaki tüm ders içerikleri Türkiye Yüzyılı Maarif Modeli / MEB konularıyla
+          uyumlu bağımsız çalışma içeriği olarak özgün biçimde hazırlanmıştır; resmî MEB
+          materyali veya MEB onaylı yayın değildir. Uygulama üzerinden üretilen deneme,
+          yazılı provası ve PDF kitapçıklar yalnızca çalışma denemesi ve pratik çıktısı
+          niteliğindedir; resmî sınav, sertifika veya diploma yerine geçmez.
         </p>
       </section>
 
@@ -66,37 +70,39 @@ export function LegalPage() {
         <div className="cluster-sm">
           <IconShield size={18} />
           <h2 id="kvkk-gizlilik-baslik" style={{ fontSize: 'var(--text-lg)' }}>
-            Gizlilik ve 6698 Sayılı KVKK Bildirimi (%100 Yerel Veri)
+            Gizlilik ve 6698 Sayılı KVKK Bildirimi (0 KB Bulut Yüklemesi)
           </h2>
         </div>
         <div className="ds-ledger">
           <div className="ds-ledger-row">
             <div className="stack-xs">
-              <strong className="text-sm">Sunucu, Hesap ve Çerez Yoktur</strong>
+              <strong className="text-sm">Varsayılan Yerel Mod (0 KB Bulut Yüklemesi)</strong>
               <p className="text-xs text-muted prose">
-                Uygulama statik olarak çalışır. Reklam ağı, üçüncü taraf takip çerezi,
-                analitik pikseli veya kullanıcı verisi toplayan harici bir veritabanı yoktur.
+                Varsayılan modda 0 KB bulut yüklemesi vardır; veriler yalnızca cihazınızda (
+                <code>IndexedDB</code> ve <code>localStorage</code>) saklanır. Reklam ağı,
+                üçüncü taraf takip çerezi, analitik pikseli veya harici veritabanı yoktur.
               </p>
             </div>
           </div>
           <div className="ds-ledger-row">
             <div className="stack-xs">
-              <strong className="text-sm">Veriler Yalnızca Kendi Cihazında Saklanır</strong>
+              <strong className="text-sm">İsteğe Bağlı BYOK Yapay Zekâ Uyarısı</strong>
               <p className="text-xs text-muted prose">
-                İsteğe bağlı girdiğin ad, soyad, okul bilgisi, soru geçmişi, hata kutusu,
-                flashkart tekrarları ve Pomodoro kayıtları yalnızca kendi tarayıcının{' '}
-                <code>localStorage</code> ve <code>IndexedDB</code> deposunda tutulur.
+                Varsayılan yerel modda 0 KB dış veri çıkışı vardır. Kullanıcı isteğe bağlı
+                olarak kendi API anahtarıyla harici AI (OpenRouter/Gemini/OpenAI) özelliğini
+                etkinleştirirse yazılan soru/metin doğrudan seçilen üçüncü taraf API
+                sağlayıcısına iletilir (18 yaş altı kullanıcıların veli/öğretmen bilgisi
+                dahilinde kullanması önerilir). Yerel Ollama tercih edildiğinde trafik
+                cihazınızda kalır.
               </p>
             </div>
           </div>
           <div className="ds-ledger-row">
             <div className="stack-xs">
-              <strong className="text-sm">BYOK Yapay Zekâ İsteğe Bağlıdır</strong>
+              <strong className="text-sm">Harici Bağlantılar ve Gömülü Simülasyonlar</strong>
               <p className="text-xs text-muted prose">
-                Açık uçlu yazılı değerlendirmesi için Ayarlar’dan kendi API anahtarını
-                (Gemini, OpenAI-uyumlu veya yerel Ollama) girersen, yalnızca değerlendirme
-                isteklerin doğrudan tarayıcından seçtiğin sağlayıcıya gönderilir. BozkırEdu
-                sunucuları bu anahtarı veya metni asla görmez.
+                PhET Colorado veya GeoGebra gibi harici bağlantılar açıldığında ilgili üçüncü
+                taraf sitenin gizlilik politikası geçerlidir.
               </p>
             </div>
           </div>
@@ -117,26 +123,29 @@ export function LegalPage() {
         <div className="cluster-sm">
           <IconBookOpen size={18} />
           <h2 id="lisans-baslik" style={{ fontSize: 'var(--text-lg)' }}>
-            Açık Kaynak Lisansları ve Atıflar
+            Çift Lisans Yapısı ve Açık Kaynak Atıfları
           </h2>
         </div>
         <div className="ds-ledger">
           <div className="ds-ledger-row">
             <div className="stack-xs">
-              <strong className="text-sm">Kaynak Kod — MIT Lisansı</strong>
+              <strong className="text-sm">Kaynak Kodu — MIT Lisansı (LICENSE)</strong>
               <p className="text-xs text-muted">
-                BozkırEdu Dershane kaynak kodu MIT Lisansı altında özgürce incelenebilir,
-                kopyalanabilir ve geliştirilebilir.
+                BozkırEdu Dershane uygulama kaynak kodu (TypeScript, React, CSS, motorlar)
+                yalnızca <code>LICENSE</code> dosyasında yer alan MIT Lisansı kapsamındadır.
               </p>
             </div>
             <span className="ds-course-code">MIT</span>
           </div>
           <div className="ds-ledger-row">
             <div className="stack-xs">
-              <strong className="text-sm">Özgün Ders İçerikleri &amp; SVG Diyagramlar</strong>
+              <strong className="text-sm">
+                Özgün Ders İçerikleri &amp; SVG Diyagramlar — CC BY-SA 4.0 (CONTENT_LICENSE.md)
+              </strong>
               <p className="text-xs text-muted">
-                Konu özetleri, flashkartlar, sorular ve vektör çizimler atıf ve aynı lisansla
-                paylaşım koşuluyla sunulur.
+                Özgün konu özetleri, flashkartlar, çalışma soruları, rubrikler ve SVG
+                diyagramlar kaynak koddan ayrı olarak <code>CONTENT_LICENSE.md</code>{' '}
+                dosyasında belirtilen CC BY-SA 4.0 lisansı ile sunulur.
               </p>
             </div>
             <span className="ds-course-code">CC BY-SA 4.0</span>
@@ -156,7 +165,9 @@ export function LegalPage() {
               <strong className="text-sm">Harici Simülasyon Bağlantıları</strong>
               <p className="text-xs text-muted">
                 PhET Interactive Simulations (University of Colorado Boulder, CC BY 4.0) ve
-                GeoGebra bağlantıları ilgili kurumların kendi sayfalarına yönlendirir.
+                GeoGebra bağlantıları ilgili kurumların kendi sayfalarına yönlendirir;
+                harici bağlantılar açıldığında ilgili üçüncü taraf sitenin gizlilik
+                politikası geçerlidir.
               </p>
             </div>
             <span className="ds-course-code">CC BY 4.0</span>
@@ -176,12 +187,12 @@ export function LegalPage() {
         </p>
         <div className="cluster-sm">
           <a
-            href="https://github.com/bozkirai"
+            href="https://github.com/BozkirAI/dershane"
             target="_blank"
             rel="noopener noreferrer"
             className="ds-btn ds-btn--primary ds-btn--sm"
           >
-            <span>GitHub / BozkırAI</span>
+            <span>GitHub / BozkırAI/dershane</span>
             <IconArrowUpRight size={14} />
           </a>
           <Link to="/ayarlar" className="ds-btn ds-btn--secondary ds-btn--sm">

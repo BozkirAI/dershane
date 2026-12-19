@@ -2,7 +2,7 @@
   "name": "online-dershane",
   "private": true,
   "version": "0.1.0",
-  "description": "BozkırEdu Dershane — 9, 10 ve 11. sınıf Anadolu ve Fen Lisesi öğrencileri için %100 ücretsiz, açık kaynaklı ve yerel öncelikli çevrimiçi dershane.",
+  "description": "BozkırEdu Dershane — 9, 10 ve 11. sınıf Anadolu ve Fen Lisesi öğrencileri için ücretsiz, bağımsız ve çevrimdışı açık kaynak çalışma platformu.",
   "type": "module",
   "license": "MIT",
   "scripts": {

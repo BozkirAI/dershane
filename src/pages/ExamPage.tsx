@@ -368,7 +368,7 @@ export function ExamPage() {
       includeAnswerKey: true,
       includeSolutions: true,
       headerNotes:
-        'Online Dershane — Ücretsiz Anadolu ve Fen Lisesi Deneme Kitapçığı',
+        'BozkırEdu Dershane — Ücretsiz Anadolu ve Fen Lisesi Çalışma Denemesi Kitapçığı',
       questions: generated.questions,
     });
     if (!res.opened) {

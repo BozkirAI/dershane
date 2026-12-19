@@ -121,7 +121,7 @@ export function PomodoroPage() {
     if (typeof document !== 'undefined') {
       if (snapshot.status === 'running' && snapshot.phase !== 'idle') {
         const shortPhase = snapshot.phase === 'work' ? 'Odak' : 'Mola';
-        document.title = `${formatTimer(snapshot.remainingSeconds)} · ${shortPhase} | Online Dershane`;
+        document.title = `${formatTimer(snapshot.remainingSeconds)} · ${shortPhase} | BozkırEdu Dershane`;
       } else {
         document.title = meta.title;
       }

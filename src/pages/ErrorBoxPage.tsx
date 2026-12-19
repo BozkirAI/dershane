@@ -450,7 +450,7 @@ export function ErrorBoxPage() {
 
   const handleExportMarkdown = useCallback(() => {
     const lines: string[] = [
-      '# Online Dershane — Yer İmlerim, Notlarım ve Hata Defterim',
+      '# BozkırEdu Dershane — Yer İmlerim, Notlarım ve Hata Defterim',
       '',
       `Dışa aktarma tarihi: ${new Date().toLocaleDateString('tr-TR')}`,
       '',

@@ -147,10 +147,10 @@ export function getRouteMeta(
 
   if (cleanPath === '/') {
     return createMeta(
-      'BozkırEdu Dershane | 9, 10 ve 11. Sınıf Ücretsiz Hazırlık',
-      '9, 10 ve 11. sınıf Anadolu ve Fen Lisesi öğrencileri için ücretsiz, açık kaynaklı çevrimdışı dershane: konu anlatımı, sarmal deneme, flashkart ve hata kutusu.',
+      'BozkırEdu Dershane · 9-11. Sınıf Açık Kaynak Çalışma',
+      '9, 10 ve 11. sınıf Anadolu ve Fen Lisesi için ücretsiz, bağımsız açık kaynak çalışma platformu: konu özeti, çalışma denemesi, flashkart ve hata kutusu.',
       '/',
-      'BozkırEdu Dershane: 9, 10 ve 11. Sınıf Ücretsiz Çalışma Platformu',
+      'BozkırEdu Dershane — 9, 10 ve 11. sınıf ücretsiz, çevrimdışı açık kaynak çalışma platformu.',
     );
   }
 
@@ -262,10 +262,10 @@ export function getRouteMeta(
       ),
     '/yazili': () =>
       createMeta(
-        'Açık Uçlu Okul Yazılısı Simülasyonu | BozkırEdu',
-        'MEB açık uçlu yazılı formatında soruları çözün, adım adım puanlama rubriğiyle kendi cevabınızı değerlendirin ve okul sınavlarına eksiksiz şekilde hazırlanın.',
+        'Açık Uçlu Okul Yazılısı Pratiği | BozkırEdu',
+        'Türkiye Yüzyılı Maarif Modeli ve MEB konularıyla uyumlu açık uçlu çalışma sorularını çözün, rubrikle kendi cevabınızı değerlendirin ve yazılıya hazırlanın.',
         '/yazili',
-        'Açık Uçlu Yazılı Simülasyonu',
+        'Açık Uçlu Yazılı Pratiği ve Provası',
       ),
     '/simulasyonlar': () =>
       createMeta(

@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h3 align="center">9, 10 ve 11. sınıf Anadolu &amp; Fen Lisesi öğrencileri için ücretsiz, açık kaynaklı ve çevrimdışı online dershane</h3>
+<h3 align="center">BozkırEdu Dershane — 9, 10 ve 11. sınıf ücretsiz, çevrimdışı açık kaynak çalışma platformu</h3>
 
 <p align="center">
   <strong>Canlı Site:</strong> <a href="https://dershane.bozkiredu.org">https://dershane.bozkiredu.org</a> ·
@@ -22,7 +22,8 @@
   <img src="https://img.shields.io/badge/Sim%C3%BClasyon-10%20SVG%20%2B%2018%20PhET-000000?style=flat-square" alt="10 SVG Simülasyon" />
   <img src="https://img.shields.io/badge/Tema-17%20Tema-000000?style=flat-square" alt="17 Tema" />
   <img src="https://img.shields.io/badge/PWA-%C3%87evrimd%C4%B1%C5%9F%C4%B1%20Yerel-000000?style=flat-square" alt="Çevrimdışı PWA" />
-  <img src="https://img.shields.io/badge/Lisans-MIT-000000?style=flat-square" alt="MIT Lisansı" />
+  <img src="https://img.shields.io/badge/Kod-MIT-000000?style=flat-square" alt="MIT Lisansı (Kod)" />
+  <img src="https://img.shields.io/badge/%C4%B0%C3%A7erik-CC%20BY--SA%204.0-000000?style=flat-square" alt="CC BY-SA 4.0 (Özgün İçerik)" />
 </p>
 
 <p align="center">
@@ -38,7 +39,7 @@ BozkırEdu Dershane, tamamen tarayıcı üzerinde (`IndexedDB` + `localStorage`)
 ## Öne Çıkan Özellikler
 
 ### Müfredat ve Çalışma Stüdyosu (9, 10 ve 11. Sınıf)
-- **Güncel MEB Müfredatı (2024–2027):** 9 ve 10. sınıflar **Türkiye Yüzyılı Maarif Modeli** (`maarif_2024`), 11. sınıflar **AYT alan müfredatı + 2026–2027 Maarif geçiş üniteleri** (Üstel/Logaritmik Fonksiyonlar, Çokgenler & Özel Dörtgenler, İki Değişkenli İstatistik, Bitkilerde Tepki ve Homeostazi) ile kapsanır.
+- **Türkiye Yüzyılı Maarif Modeli / MEB Konularıyla Uyumlu Bağımsız Çalışma İçeriği (2024–2027):** 9 ve 10. sınıflar **Türkiye Yüzyılı Maarif Modeli** (`maarif_2024`), 11. sınıflar **AYT alan müfredatı + 2026–2027 Maarif geçiş üniteleri** (Üstel/Logaritmik Fonksiyonlar, Çokgenler & Özel Dörtgenler, İki Değişkenli İstatistik, Bitkilerde Tepki ve Homeostazi) ile uyumlu özgün çalışma içeriği sunar (resmî MEB materyali veya MEB onaylı yayın değildir).
 - **29 Ders, 146 Ünite, 184 Konu:** Özgün ve sade dille yazılmış konu özetleri, anlatımlar, kazanım listeleri, anahtar kavramlar ve çözümlü örnekler.
 - **Okuma Stüdyosu:** Akış veya adım adım kart modu (`←`/`→`), `A- / A / A+` metin ölçeği, "Anladım" işareti, yer imi, kişisel konu notu ve `.md` Markdown dışa aktarma.
 - **A–Z Kavram Sözlüğü & Yazılı Takvimi:** Türkçe `İ/i` ve `I/ı` duyarlı anlık sözlük araması ile yaklaşan yazılılar için geri sayım ve 3 gün kala uyarı bandı.
@@ -142,15 +143,20 @@ node scripts/generate-audio.mjs
 │   ├── storage/                   # IndexedDB, localStorage ve JSON yedekleme katmanı
 │   └── styles/                    # tokens.css, themes.css (17 tema), base.css, components.css
 ├── tests/                         # 63 Vitest birim, müfredat, güvenlik, SEO ve UI testi
-├── LICENSE                        # MIT Lisansı
+├── CONTENT_LICENSE.md             # Özgün ders içerikleri & SVG diyagramlar lisansı (CC BY-SA 4.0)
+├── LICENSE                        # Yazılım kaynak kodu lisansı (MIT)
 └── vercel.json                    # Vercel güvenlik başlıkları ve SPA rewrite
 ```
 
 ---
 
-## Yasal Uyarı, Gizlilik ve Lisans
+## Yasal Uyarı, Gizlilik ve Çift Lisans
 
-- **Resmî Kurum Bağımsızlığı:** BozkırEdu Dershane; T.C. Millî Eğitim Bakanlığı (MEB), ÖSYM, EBA, OGM Materyal veya MEBİ ile hiçbir resmî bağı, ortaklığı veya temsili bulunmayan bağımsız bir topluluk projesidir. Ayrıntılar uygulamadaki `/yasal` sayfasında yer alır.
-- **Gizlilik (6698 KVKK):** Sunucu, hesap, reklam ağı veya takip çerezi yoktur; çalışma verileri yalnızca kullanıcının kendi tarayıcısında tutulur.
-- **Yazılım Kodu:** [MIT Lisansı](LICENSE) altında açık kaynaklıdır.
-- **Özgün Ders İçerikleri & Diyagramlar:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) altında paylaşılır. Ticari yayınevi veya telifli sınav soruları kopyalanmaz.
+- **Resmî Kurum Bağımsızlığı (TR):** BozkırEdu Dershane, T.C. Millî Eğitim Bakanlığı (MEB) veya herhangi bir resmi kurum ile bağlantılı değildir; 5580 sayılı Kanun kapsamında ticari/özel öğretim kurumu (kurs/dershane) hizmeti sunmaz. Tamamen ücretsiz, açık kaynak ve bağımsız bir bireysel çalışma aracıdır. Ayrıntılar uygulamadaki `/yasal` sayfasında yer alır.
+- **Independence Disclaimer (EN):** BozkırEdu Dershane is not affiliated with the Ministry of National Education (MEB) or any official authority, and does not operate as a licensed tutoring institution. It is a free, open-source, independent self-study tool.
+- **Varsayılan Yerel Mod & Gizlilik (6698 KVKK):** Varsayılan modda 0 KB bulut yüklemesi vardır; veriler yalnızca cihazınızda (`IndexedDB` ve `localStorage`) saklanır. Sunucu, hesap, reklam ağı veya takip çerezi yoktur.
+- **İsteğe Bağlı BYOK AI Uyarısı:** Varsayılan yerel modda 0 KB dış veri çıkışı vardır. Kullanıcı isteğe bağlı olarak kendi API anahtarıyla harici AI (OpenRouter/Gemini/OpenAI) özelliğini etkinleştirirse yazılan soru/metin doğrudan seçilen üçüncü taraf API sağlayıcısına iletilir (18 yaş altı kullanıcıların veli/öğretmen bilgisi dahilinde kullanması önerilir).
+- **Harici Simülasyon Bağlantıları (PhET / GeoGebra):** Harici bağlantılar açıldığında ilgili üçüncü taraf sitenin gizlilik politikası geçerlidir.
+- **Çift Lisans Yapısı:**
+  - **Kaynak Kodu:** [`LICENSE`](./LICENSE) — MIT Lisansı
+  - **Özgün Ders İçerikleri & SVG Diyagramlar:** [`CONTENT_LICENSE.md`](./CONTENT_LICENSE.md) — CC BY-SA 4.0 (ticari yayınevi veya telifli sınav soruları kopyalanmaz).

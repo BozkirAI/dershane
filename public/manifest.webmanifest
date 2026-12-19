@@ -1,7 +1,7 @@
 {
-  "name": "BozkırEdu Dershane - 9, 10 ve 11. Sınıf",
+  "name": "BozkırEdu Dershane · Açık Kaynak Çalışma Platformu",
   "short_name": "BozkırEdu",
-  "description": "Anadolu ve Fen Lisesi 9, 10 ve 11. sınıf öğrencileri için ücretsiz, açık kaynaklı ve çevrimdışı çalışan çalışma platformu.",
+  "description": "9, 10 ve 11. sınıf Anadolu ve Fen Lisesi için ücretsiz, bağımsız ve çevrimdışı açık kaynak çalışma platformu. MEB veya 5580 sayılı Kanun kapsamındaki bir kurumla bağlantılı değildir.",
   "background_color": "#f7f4ec",
   "theme_color": "#171411",
   "start_url": "/",

@@ -1087,11 +1087,14 @@ export function SettingsPage() {
           <div className="ds-callout">
             <IconShield size={18} />
             <div>
-              <strong>Gizlilik Notu:</strong> API anahtarınız ve uç nokta
-              bilgileriniz yalnızca kendi tarayıcınızın{' '}
-              <code>localStorage</code> alanında tutulur; BozkırEdu Dershane
-              sunucusu yoktur ve üçüncü taraflara izinsiz veri aktarılmaz.{' '}
-              <Link to="/yasal">Yasal Uyarı &amp; KVKK detayları</Link>.
+              <strong>Gizlilik ve BYOK Uyarısı:</strong> Varsayılan yerel modda 0 KB
+              dış veri çıkışı vardır; veriler yalnızca cihazınızda (IndexedDB) saklanır.
+              Kullanıcı isteğe bağlı olarak kendi API anahtarıyla harici AI
+              (OpenRouter/Gemini/OpenAI) özelliğini etkinleştirirse yazılan soru/metin
+              doğrudan seçilen üçüncü taraf API sağlayıcısına iletilir (18 yaş altı
+              kullanıcıların veli/öğretmen bilgisi dahilinde kullanması önerilir). API
+              anahtarınız yalnızca tarayıcınızın <code>localStorage</code> alanında
+              tutulur. <Link to="/yasal">Yasal Uyarı &amp; KVKK detayları</Link>.
             </div>
           </div>
 

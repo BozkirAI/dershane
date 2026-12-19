@@ -88,7 +88,7 @@ export function WrittenExamPage() {
       buildQuizSchema({
         title: 'Açık Uçlu Okul Yazılısı Simülasyonu',
         description:
-          'MEB açık uçlu yazılı formatında adım adım rubrikli değerlendirme ve örnek cevaplar.',
+          'Türkiye Yüzyılı Maarif Modeli ve MEB konularıyla uyumlu bağımsız açık uçlu çalışma soruları, adım adım rubrik ve pratik çıktısı.',
         canonicalPath: '/yazili',
       }),
     [],
@@ -410,7 +410,7 @@ export function WrittenExamPage() {
       subjectId === 'all' ? 'Karma Dersler' : SUBJECT_LABELS[subjectId];
     const res = openBookletPrintDialog({
       title: `${grade}. Sınıf ${subjectLabel} Açık Uçlu Yazılı Sınavı`,
-      subtitle: `${openEndedList.length} Açık Uçlu Soru · MEB Rubrikli Değerlendirme Anahtarı`,
+      subtitle: `${openEndedList.length} Açık Uçlu Çalışma Sorusu · Rubrikli Değerlendirme Anahtarı`,
       grade,
       examType: 'okul_yazilisi',
       columns: 1,
@@ -444,10 +444,10 @@ export function WrittenExamPage() {
         <div className="stack-xs">
           <h1>{meta.h1}</h1>
           <p className="text-muted prose">
-            MEB ortak yazılı biçimine uygun açık uçlu soruları yanıtla, adım
-            adım puanlama rubriğiyle kendi puanını hesapla; istersen sıfır
-            maliyetli istemi kopyala veya kendi yerel BYOK anahtarınla geri
-            bildirim al.
+            Türkiye Yüzyılı Maarif Modeli ve MEB konularıyla uyumlu bağımsız
+            açık uçlu çalışma sorularını yanıtla, adım adım puanlama rubriğiyle
+            kendi pratik puanını hesapla; istersen sıfır maliyetli istemi
+            kopyala veya kendi yerel BYOK anahtarınla geri bildirim al.
           </p>
         </div>
         <Button

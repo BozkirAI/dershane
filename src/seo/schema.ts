@@ -42,9 +42,9 @@ export function buildOrganizationAndWebsiteSchema(): Record<string, unknown> {
         '@id': `${SITE_URL}/#organization`,
         name: SITE_NAME,
         url: `${SITE_URL}/`,
-        sameAs: ['https://bozkiredu.org', 'https://github.com/bozkirai'],
+        sameAs: ['https://bozkiredu.org', 'https://github.com/BozkirAI/dershane'],
         description:
-          '9, 10 ve 11. sınıf Anadolu ve Fen Lisesi öğrencileri için ücretsiz, açık kaynaklı ve yerel öncelikli bağımsız çalışma platformu.',
+          'BozkırEdu Dershane, T.C. Millî Eğitim Bakanlığı (MEB) veya herhangi bir resmi kurum ile bağlantılı değildir; 5580 sayılı Kanun kapsamında ticari/özel öğretim kurumu (kurs/dershane) hizmeti sunmaz. Tamamen ücretsiz, açık kaynak ve bağımsız bir bireysel çalışma aracıdır.',
       },
       {
         '@type': 'WebSite',

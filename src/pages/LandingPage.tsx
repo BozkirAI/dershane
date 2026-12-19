@@ -511,14 +511,13 @@ export function LandingPage() {
         <div className="stack-sm min-w-0 ds-hero-stagger">
           <div className="cluster-sm">
             <Badge tone="neutral" dot>
-              Açık kaynak · MIT · %100 ücretsiz · Çevrimdışı PWA · 9–11. Sınıf
+              Açık kaynak · MIT / CC BY-SA 4.0 · %100 ücretsiz · Çevrimdışı PWA · 9–11. Sınıf
             </Badge>
           </div>
 
           <h1 id="landing-hero-title" className="ds-hero-title">
-            <span className="ds-brand-light">Sınırsız, ücretsiz ve </span>
-            <span className="ds-brand-emphasis">açık kaynak</span>
-            <span className="ds-brand-light"> lise dershanesi</span>
+            <span className="ds-brand-light">BozkırEdu Dershane — 9, 10 ve 11. sınıf ücretsiz, çevrimdışı </span>
+            <span className="ds-brand-emphasis">açık kaynak çalışma platformu.</span>
           </h1>
 
           <p className="ds-hero-lead" style={{ fontSize: 'var(--text-sm)' }}>

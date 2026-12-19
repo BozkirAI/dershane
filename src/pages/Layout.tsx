@@ -347,13 +347,15 @@ function SiteFooter({
               9, 10 ve 11. sınıf Anadolu ve Fen Lisesi öğrencileri için %100 ücretsiz,
               açık kaynaklı ve çevrimdışı yerel çalışma alanı.
             </p>
-            <p className="text-xs text-muted" style={{ maxWidth: '42ch' }}>
+            <p className="text-xs text-muted" style={{ maxWidth: '48ch' }}>
               <strong style={{ color: 'var(--text)', fontWeight: 600 }}>
                 Resmî kurum bağlantısı yoktur:
               </strong>{' '}
-              T.C. Millî Eğitim Bakanlığı (MEB), ÖSYM, EBA veya MEBİ ile resmî bir
-              bağlantısı, ortaklığı ya da onayı bulunmayan bağımsız bir topluluk
-              projesidir.
+              BozkırEdu Dershane, T.C. Millî Eğitim Bakanlığı (MEB) veya
+              herhangi bir resmi kurum ile bağlantılı değildir; 5580 sayılı
+              Kanun kapsamında ticari/özel öğretim kurumu (kurs/dershane)
+              hizmeti sunmaz. Tamamen ücretsiz, açık kaynak ve bağımsız bir
+              bireysel çalışma aracıdır.
             </p>
           </div>
 
@@ -392,11 +394,11 @@ function SiteFooter({
               </li>
               <li>
                 <a
-                  href="https://github.com/bozkirai"
+                  href="https://github.com/BozkirAI/dershane"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  GitHub · BozkırAI
+                  GitHub · BozkırAI/dershane
                 </a>
               </li>
             </ul>
@@ -405,9 +407,9 @@ function SiteFooter({
 
         <div className="ds-footer-bottom text-xs text-muted">
           <span>
-            dershane.bozkiredu.org · Kod: MIT · İçerik: CC BY-SA 4.0
+            dershane.bozkiredu.org · Kod: MIT · Özgün İçerik: CC BY-SA 4.0
           </span>
-          <span>Verin cihazından ayrılmaz · 6698 KVKK Yerel Mimari</span>
+          <span>0 KB bulut yüklemesi · Veriler yalnızca cihazınızda (IndexedDB)</span>
         </div>
       </div>
     </footer>
