@@ -86,14 +86,14 @@ export function LegalPage() {
           </div>
           <div className="ds-ledger-row">
             <div className="stack-xs">
-              <strong className="text-sm">İsteğe Bağlı BYOK Yapay Zekâ Uyarısı</strong>
+              <strong className="text-sm">BYOK Yapay Zekâ ve Harici Bağlantılar Uyarısı</strong>
               <p className="text-xs text-muted prose">
-                Varsayılan yerel modda 0 KB dış veri çıkışı vardır. Kullanıcı isteğe bağlı
-                olarak kendi API anahtarıyla harici AI (OpenRouter/Gemini/OpenAI) özelliğini
-                etkinleştirirse yazılan soru/metin doğrudan seçilen üçüncü taraf API
-                sağlayıcısına iletilir (18 yaş altı kullanıcıların veli/öğretmen bilgisi
-                dahilinde kullanması önerilir). Yerel Ollama tercih edildiğinde trafik
-                cihazınızda kalır.
+                Varsayılan yerel modda 0 KB dış veri çıkışı vardır; veriler yalnızca
+                cihazınızda (IndexedDB) saklanır. İsteğe bağlı harici bağlantılar
+                (PhET/GeoGebra) açıldığında ilgili üçüncü taraf sitenin gizlilik politikası
+                geçerlidir. İsteğe bağlı BYOK AI (OpenRouter / Gemini / OpenAI)
+                etkinleştirilirse — 18 yaş altı öğrencilerde veli bilgisi dahilinde —
+                yalnızca yazılan metin seçilen API sağlayıcısına iletilir.
               </p>
             </div>
           </div>
@@ -143,9 +143,9 @@ export function LegalPage() {
                 Özgün Ders İçerikleri &amp; SVG Diyagramlar — CC BY-SA 4.0 (CONTENT_LICENSE.md)
               </strong>
               <p className="text-xs text-muted">
-                Özgün konu özetleri, flashkartlar, çalışma soruları, rubrikler ve SVG
-                diyagramlar kaynak koddan ayrı olarak <code>CONTENT_LICENSE.md</code>{' '}
-                dosyasında belirtilen CC BY-SA 4.0 lisansı ile sunulur.
+                Kod lisansı: MIT · Özgün ders içeriği lisansı: CC BY-SA 4.0 (yalnızca
+                BozkırEdu ekibi tarafından üretilen özgün içerikler için geçerlidir; MEB,
+                ÖSYM veya yayınevlerine ait telifli soru/metin/görsel barındırmaz).
               </p>
             </div>
             <span className="ds-course-code">CC BY-SA 4.0</span>

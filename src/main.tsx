@@ -10,6 +10,18 @@ import { getUserPreferences, PREFS_CHANGED_EVENT } from './storage';
 import type { UserPreferences } from './types';
 import { App } from './App';
 
+if (typeof window !== 'undefined') {
+  try {
+    const redirect = window.sessionStorage.getItem('bozkiredu_spa_redirect');
+    if (redirect && redirect.startsWith('/')) {
+      window.sessionStorage.removeItem('bozkiredu_spa_redirect');
+      window.history.replaceState(null, '', redirect);
+    }
+  } catch {
+    // Ignore storage access errors in restricted browsing contexts.
+  }
+}
+
 function applyPreferencesToDocument(
   prefs: UserPreferences,
   suppressTransitions: boolean,

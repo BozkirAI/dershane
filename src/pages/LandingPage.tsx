@@ -528,7 +528,7 @@ export function LandingPage() {
             <span className="tabular-nums">10</span> SVG simülasyon ve{' '}
             <span className="tabular-nums">232</span> flashkart tek yerde.{' '}
             <strong style={{ color: 'var(--text)', fontWeight: 600 }}>
-              Verin cihazından asla ayrılmaz.
+              Varsayılan yerel modda verin cihazından ayrılmaz.
             </strong>
           </p>
 

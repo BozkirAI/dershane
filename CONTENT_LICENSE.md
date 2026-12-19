@@ -11,6 +11,7 @@ Copyright (c) 2026 Deniz Çınar Güven (BozkırAI / BozkırEdu)
    - Lisans dosyası: [`LICENSE`](./LICENSE)
 
 2. **Özgün Ders İçerikleri ve SVG Diyagramlar (`CC BY-SA 4.0`):**
+   - Kod lisansı: MIT · Özgün ders içeriği lisansı: CC BY-SA 4.0 (yalnızca BozkırEdu ekibi tarafından üretilen özgün içerikler için geçerlidir; MEB, ÖSYM veya yayınevlerine ait telifli soru/metin/görsel barındırmaz).
    - Kapsam: `src/data/curriculum/**` altındaki özgün konu özetleri, anlatımlar, çoktan seçmeli çalışma soruları, açık uçlu çalışma soruları, rubrikler, flashkartlar, kavram sözlüğü ve `src/assets/svg/**` altındaki özgün SVG diyagramlar.
    - Lisans metni: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/legalcode)
 

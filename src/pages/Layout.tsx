@@ -347,7 +347,7 @@ function SiteFooter({
               9, 10 ve 11. sınıf Anadolu ve Fen Lisesi öğrencileri için %100 ücretsiz,
               açık kaynaklı ve çevrimdışı yerel çalışma alanı.
             </p>
-            <p className="text-xs text-muted" style={{ maxWidth: '48ch' }}>
+            <p className="text-xs text-muted" style={{ maxWidth: '54ch' }}>
               <strong style={{ color: 'var(--text)', fontWeight: 600 }}>
                 Resmî kurum bağlantısı yoktur:
               </strong>{' '}
@@ -356,6 +356,15 @@ function SiteFooter({
               Kanun kapsamında ticari/özel öğretim kurumu (kurs/dershane)
               hizmeti sunmaz. Tamamen ücretsiz, açık kaynak ve bağımsız bir
               bireysel çalışma aracıdır.
+            </p>
+            <p className="text-xs text-muted" style={{ maxWidth: '54ch' }}>
+              Varsayılan yerel modda 0 KB dış veri çıkışı vardır; veriler
+              yalnızca cihazınızda (IndexedDB) saklanır. İsteğe bağlı harici
+              bağlantılar (PhET/GeoGebra) açıldığında ilgili üçüncü taraf
+              sitenin gizlilik politikası geçerlidir. İsteğe bağlı BYOK AI
+              (OpenRouter / Gemini / OpenAI) etkinleştirilirse — 18 yaş altı
+              öğrencilerde veli bilgisi dahilinde — yalnızca yazılan metin
+              seçilen API sağlayıcısına iletilir.
             </p>
           </div>
 
@@ -407,9 +416,11 @@ function SiteFooter({
 
         <div className="ds-footer-bottom text-xs text-muted">
           <span>
-            dershane.bozkiredu.org · Kod: MIT · Özgün İçerik: CC BY-SA 4.0
+            Kod lisansı: MIT · Özgün ders içeriği lisansı: CC BY-SA 4.0
+            (yalnızca BozkırEdu ekibi tarafından üretilen özgün içerikler için
+            geçerlidir; MEB, ÖSYM veya yayınevlerine ait telifli
+            soru/metin/görsel barındırmaz).
           </span>
-          <span>0 KB bulut yüklemesi · Veriler yalnızca cihazınızda (IndexedDB)</span>
         </div>
       </div>
     </footer>

@@ -154,9 +154,6 @@ node scripts/generate-audio.mjs
 
 - **Resmî Kurum Bağımsızlığı (TR):** BozkırEdu Dershane, T.C. Millî Eğitim Bakanlığı (MEB) veya herhangi bir resmi kurum ile bağlantılı değildir; 5580 sayılı Kanun kapsamında ticari/özel öğretim kurumu (kurs/dershane) hizmeti sunmaz. Tamamen ücretsiz, açık kaynak ve bağımsız bir bireysel çalışma aracıdır. Ayrıntılar uygulamadaki `/yasal` sayfasında yer alır.
 - **Independence Disclaimer (EN):** BozkırEdu Dershane is not affiliated with the Ministry of National Education (MEB) or any official authority, and does not operate as a licensed tutoring institution. It is a free, open-source, independent self-study tool.
-- **Varsayılan Yerel Mod & Gizlilik (6698 KVKK):** Varsayılan modda 0 KB bulut yüklemesi vardır; veriler yalnızca cihazınızda (`IndexedDB` ve `localStorage`) saklanır. Sunucu, hesap, reklam ağı veya takip çerezi yoktur.
-- **İsteğe Bağlı BYOK AI Uyarısı:** Varsayılan yerel modda 0 KB dış veri çıkışı vardır. Kullanıcı isteğe bağlı olarak kendi API anahtarıyla harici AI (OpenRouter/Gemini/OpenAI) özelliğini etkinleştirirse yazılan soru/metin doğrudan seçilen üçüncü taraf API sağlayıcısına iletilir (18 yaş altı kullanıcıların veli/öğretmen bilgisi dahilinde kullanması önerilir).
-- **Harici Simülasyon Bağlantıları (PhET / GeoGebra):** Harici bağlantılar açıldığında ilgili üçüncü taraf sitenin gizlilik politikası geçerlidir.
-- **Çift Lisans Yapısı:**
-  - **Kaynak Kodu:** [`LICENSE`](./LICENSE) — MIT Lisansı
-  - **Özgün Ders İçerikleri & SVG Diyagramlar:** [`CONTENT_LICENSE.md`](./CONTENT_LICENSE.md) — CC BY-SA 4.0 (ticari yayınevi veya telifli sınav soruları kopyalanmaz).
+- **Varsayılan Yerel Mod, BYOK AI & Harici Bağlantılar (6698 KVKK):** Varsayılan yerel modda 0 KB dış veri çıkışı vardır; veriler yalnızca cihazınızda (`IndexedDB`) saklanır. İsteğe bağlı harici bağlantılar (PhET/GeoGebra) açıldığında ilgili üçüncü taraf sitenin gizlilik politikası geçerlidir. İsteğe bağlı BYOK AI (OpenRouter / Gemini / OpenAI) etkinleştirilirse — 18 yaş altı öğrencilerde veli bilgisi dahilinde — yalnızca yazılan metin seçilen API sağlayıcısına iletilir.
+- **Çift Lisans & Telif Ayrımı:**
+  - Kod lisansı: [`LICENSE`](./LICENSE) (MIT) · Özgün ders içeriği lisansı: [`CONTENT_LICENSE.md`](./CONTENT_LICENSE.md) (CC BY-SA 4.0 — yalnızca BozkırEdu ekibi tarafından üretilen özgün içerikler için geçerlidir; MEB, ÖSYM veya yayınevlerine ait telifli soru/metin/görsel barındırmaz).

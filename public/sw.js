@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bozkiredu-dershane-v4';
+const CACHE_NAME = 'bozkiredu-dershane-v5';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
